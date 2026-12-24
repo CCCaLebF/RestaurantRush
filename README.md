@@ -4,7 +4,7 @@ A turn-based restaurant management game played from the command line. You are th
 
 - **Repository:** https://github.com/CCCaLebF/RestaurantRush.git
 - **Group:** SCEA, Group 2
-- **Members:** CALEB FOOK WEI LI, GOH ZHE YU, LI YIJIE JAY, LUCAS LIM JIAN QI 
+- **Members:** CALEB FOOK WEI LI, GOH ZHE YU, LI YIJIE JAY, LUCAS LIM JIAN QI
 - **Current stage:** Stage 3, new role and menu policy (tag `stage-3`)
 
 ## Build and run
@@ -230,13 +230,13 @@ Each stage is a tagged, runnable commit: `git checkout stage-1` (or `stage-2`, `
 | 1 | Introduction and Project Overview | 0:00 | Zhe Yu |
 | 2 | Software demo: victory walkthrough | 1:00 | Caleb |
 | 3 | Software demo: VIP customer | 2:01 | Caleb |
-| 4 | Software demo:  Critic customer | 3:00 | Caleb |
+| 4 | Software demo: Critic customer | 3:00 | Caleb |
 | 5 | Software demo: Happy hour activation | 3:20 | Caleb |
 | 6 | Software demo: defeat walkthrough | 4:55 | Caleb |
-| 7 | Sequence Diagrams for StartTurnAndHappyHour use case| 5:29 | Jay |
-| 8 | Class Diagram Stage 1| 7:42 | Lucas |
-| 9 | Class Diagram Stage 2| 8:20 | Lucas |
-| 10 | Class Diagram Stage 3| 8:57 | Lucas |
+| 7 | Sequence Diagrams for StartTurnAndHappyHour use case | 5:29 | Jay |
+| 8 | Class Diagram Stage 1 | 7:42 | Lucas |
+| 9 | Class Diagram Stage 2 | 8:20 | Lucas |
+| 10 | Class Diagram Stage 3 | 8:57 | Lucas |
 | 11 | Zhe Yu Contributions & Reflection | 9:45 | Zhe Yu |
 | 12 | Lucas Contributions & Reflection | 10:17 | Lucas |
 | 13 | Jay Contributions & Reflection | 10:44 | Jay |
